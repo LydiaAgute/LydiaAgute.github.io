@@ -1,23 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-Hans">
   <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vite App</title>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/signal-lab.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Signal Lab 是一个个人 AI 观测站，汇总前沿模型榜单、技术发布与研究动态。"
+    />
+    <title>Signal Lab · AI 前沿观测站</title>
     <script>
-      (function() {
-        const savedTheme = localStorage.getItem('theme')
-        if (savedTheme === 'light') {
-          // 保持浅色
-        } else {
-          // 默认深色，或者用户之前选择过深色
+      ;(function () {
+        try {
+          document.documentElement.classList.toggle(
+            'dark',
+            localStorage.getItem('theme') !== 'light'
+          )
+        } catch {
           document.documentElement.classList.add('dark')
         }
       })()
     </script>
-    <script type="module" crossorigin src="/assets/index-f4Mypkdm.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Budu5FlH.css">
+    <script type="module" crossorigin src="/assets/index-CCnvsK6G.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-tqb2K1_1.css">
   </head>
   <body>
     <div id="app"></div>
